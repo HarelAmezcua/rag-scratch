@@ -1,0 +1,8 @@
+# OpenAI Client
+MODEL : "gpt-5-nano"
+instructions : ""
+
+# ChromaDB and embeddings
+embedding_model : "text-embedding-3-large"
+DB_NAME : "preprocessed_db"
+DB_PATH : "data/live/vector_db.db"
